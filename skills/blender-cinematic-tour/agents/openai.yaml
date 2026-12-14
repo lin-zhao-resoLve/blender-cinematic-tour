@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 写实校园漫游"
+  short_description: "复用写实建筑、树木、人物和运动规则，渲染并验收 Blender 校园短片"
+  default_prompt: "请用 $blender-cinematic-tour 为指定校园制作写实三维漫游，交付 MP4 和下载页。"

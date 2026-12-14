@@ -1,0 +1,102 @@
+{
+  "title": "Northeastern University · Boston in Autumn",
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "samples": 64,
+  "fade_out": 12,
+  "credits_file": "credits.txt",
+  "audio": [
+    "audio/score.wav",
+    "audio/ambience.wav"
+  ],
+  "shots": [
+    {
+      "name": "Boston skyline",
+      "file": "01.blend",
+      "start": 1,
+      "count": 96,
+      "look": "boston-01",
+      "overlay": "titles/0.png"
+    },
+    {
+      "name": "Huntington Avenue",
+      "file": "02.blend",
+      "start": 97,
+      "count": 96,
+      "look": "boston-02",
+      "overlay": "titles/1.png",
+      "render_size": [
+        3840,
+        2160
+      ],
+      "samples": 48
+    },
+    {
+      "name": "Krentzman Quad",
+      "file": "03.blend",
+      "start": 193,
+      "count": 96,
+      "look": "boston-03",
+      "overlay": "titles/2.png"
+    },
+    {
+      "name": "Ell Hall",
+      "file": "04.blend",
+      "start": 289,
+      "count": 96,
+      "look": "boston-04",
+      "overlay": "titles/3.png"
+    },
+    {
+      "name": "Centennial Common and West Village",
+      "file": "05.blend",
+      "start": 385,
+      "count": 96,
+      "look": "boston-05",
+      "overlay": "titles/4.png"
+    },
+    {
+      "name": "Snell Library",
+      "file": "06.blend",
+      "start": 481,
+      "count": 96,
+      "look": "boston-06",
+      "overlay": "titles/5.png"
+    },
+    {
+      "name": "PedX",
+      "file": "07.blend",
+      "start": 577,
+      "count": 96,
+      "look": "boston-07",
+      "overlay": "titles/6.png"
+    },
+    {
+      "name": "ISEC and EXP",
+      "file": "08.blend",
+      "start": 673,
+      "count": 96,
+      "look": "boston-08",
+      "overlay": "titles/7.png"
+    },
+    {
+      "name": "Matthews Arena",
+      "file": "09.blend",
+      "start": 769,
+      "count": 96,
+      "look": "boston-09",
+      "overlay": "titles/8.png"
+    },
+    {
+      "name": "Campus finale",
+      "file": "10.blend",
+      "start": 865,
+      "count": 96,
+      "look": "boston-10",
+      "overlay": "titles/9.png"
+    }
+  ]
+}
